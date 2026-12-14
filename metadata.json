@@ -1,0 +1,6 @@
+{
+  "name": "KeepLocal",
+  "description": "Notas rápidas, listas y recordatorios 100% locales y sin conexión para Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
